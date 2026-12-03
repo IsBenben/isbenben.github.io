@@ -29,7 +29,7 @@
 <template>
   <div class="error">
     <div class="oops">
-      <Icon icon="fa-solid fa-circle-exclamation" class="circled" />
+      <Icon name="fa6-solid:circle-exclamation" class="circled" />
       出错了
     </div>
     <slot></slot>

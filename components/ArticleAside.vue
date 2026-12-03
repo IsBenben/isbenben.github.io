@@ -52,7 +52,7 @@ aside {
     <div class="aside-item">
       <h2>文章信息</h2>
       <div class="metadata-line">
-        <Icon icon="far fa-calendar-days" />发布日期：{{
+        <Icon name="fa6-regular:calendar-days" />发布日期：{{
           props.article.date.replace(/\/0/g, '/')
         }}
       </div>

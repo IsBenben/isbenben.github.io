@@ -78,10 +78,10 @@ const randomArticles = useState('random-articles-' + title, () =>
     {{ count !== 0 ? '推荐' : '全部' }}{{ title }}
     <span v-if="count !== 0" class="buttons">
       <button @click="randomArticles = pickRandom(4)" class="button">
-        <Icon icon="fa-solid fa-arrow-rotate-right" class="icon" />刷新
+        <Icon name="fa6-solid:arrow-rotate-right" class="icon" />刷新
       </button>
       <a :href="`/pages#cards-${title}`" class="button">
-        <Icon icon="fa-solid fa-chevron-right" class="icon" />全部{{ title }}
+        <Icon name="fa6-solid:chevron-right" class="icon" />全部{{ title }}
       </a>
     </span>
   </h2>

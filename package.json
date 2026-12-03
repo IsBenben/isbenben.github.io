@@ -12,11 +12,8 @@
   },
   "packageManager": "pnpm@10.33.0",
   "dependencies": {
-    "@fortawesome/fontawesome-svg-core": "^7.3.1",
-    "@fortawesome/free-regular-svg-icons": "^7.3.1",
-    "@fortawesome/free-solid-svg-icons": "^7.3.1",
-    "@fortawesome/vue-fontawesome": "^3.3.3",
     "@nuxt/content": "^3.16.2",
+    "@nuxt/icon": "^2.6.4",
     "@nuxtjs/color-mode": "^4.1.0",
     "@nuxtjs/sitemap": "^9.1.0",
     "better-sqlite3": "^12.11.1",
@@ -29,6 +26,8 @@
     "vue-router": "^5.4.0"
   },
   "devDependencies": {
+    "@iconify-json/fa6-regular": "^1.2.4",
+    "@iconify-json/fa6-solid": "^1.2.4",
     "@types/hast": "^3.0.5",
     "gh-pages": "^6.3.0",
     "hastscript": "^9.0.3",

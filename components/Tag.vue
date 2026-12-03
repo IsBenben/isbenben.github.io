@@ -50,6 +50,6 @@ const tagWidth = computed(() => {
     :href="`/tags/${type}-${text}`"
     :title="`${typeName} - ${typeDescription}\n${tagDescription}`"
   >
-    <Icon :icon="typeIcon" />{{ tagName }}
+    <Icon :name="typeIcon" />{{ tagName }}
   </a>
 </template>

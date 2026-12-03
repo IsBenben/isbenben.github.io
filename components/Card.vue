@@ -84,7 +84,7 @@ if (import.meta.client) {
         </p>
         <div class="information">
           <span
-            ><Icon icon="fa-regular fa-calendar-days" />日期：{{
+            ><Icon name="fa6-regular:calendar-days" />日期：{{
               article.date.replace(/\/0/g, '/')
             }}</span
           >

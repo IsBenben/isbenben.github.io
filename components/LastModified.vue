@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import Icon from './Icon.vue';
-
 const props = defineProps<{ date: string }>();
 
 const daysAgo = ref<number | null>(null);
@@ -31,7 +29,7 @@ onMounted(() => {
 <template>
   <div class="last-modified">
     <p>
-      <Icon icon="fa-solid fa-circle-info" /> 此页面最后编辑于{{ props.date
+      <Icon name="fa6-solid:circle-info" /> 此页面最后编辑于{{ props.date
       }}<template v-if="daysAgo !== null">（{{ daysAgo }}天前）</template
       >，部分内容可能已经过时。
     </p>

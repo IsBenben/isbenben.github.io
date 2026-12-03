@@ -5,7 +5,7 @@
       "支持多种运算格式，负数，小数。用户操作有非线性的流畅动效。支持识别常见语法错误，计算错误。",
       "纯Scratch实现，利用到栈，递归等技巧，实时显示运算结果。",
     ],
-  "date": "2025/04/29",
+  "date": "2025-04-29",
   "tags":
     [["lang", "scratch3"], ["inspiration", "adaptation"], ["content", "tool"]],
   "links": [["/raw/animated-calculator.html", "体验"]],

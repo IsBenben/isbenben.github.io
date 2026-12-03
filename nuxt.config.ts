@@ -35,8 +35,8 @@ export default defineNuxtConfig({
     '@nuxt/content',
     'nuxt-github-pages',
     '@nuxtjs/color-mode',
+    '@nuxt/icon',
   ],
-  plugins: ['~/plugins/fontawesome.ts'],
   site: {
     url: BASE_URL,
     name: SITENAME,
@@ -54,7 +54,7 @@ export default defineNuxtConfig({
       link: [{ rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     },
   },
-  css: ['~/assets/index.scss', '@fortawesome/fontawesome-svg-core/styles.css'],
+  css: ['~/assets/index.scss'],
   nitro: {
     prerender: {
       crawlLinks: true,
@@ -148,6 +148,14 @@ export default defineNuxtConfig({
       type: 'Person',
       name: 'IsBenben',
       url: BASE_URL,
+    },
+  },
+  icon: {
+    provider: 'server',
+    fallbackToApi: false,
+    clientBundle: {
+      scan: true,
+      sizeLimitKb: 256,
     },
   },
   typescript: {

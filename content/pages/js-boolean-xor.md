@@ -5,7 +5,7 @@
       "在JavaScript中定义xor异或函数，传入两个布尔值，返回参数异或结果。",
       "本文介绍四种方法实现布尔值异或，可根据实际需求选择。",
     ],
-  "date": "2026/09/03",
+  "date": "2026-09-03",
   "tags":
     [["lang", "web"], ["inspiration", "original"], ["content", "snippet"]],
   "links": [],

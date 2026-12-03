@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import Icon from './Icon.vue';
-
 const colorMode = useColorMode();
 
 colorMode.preference;
@@ -29,8 +27,8 @@ function toggleTheme() {
 <template>
   <ClientOnly>
     <button @click="toggleTheme" class="theme-switcher" aria-label="主题切换">
-      <Icon v-show="colorMode.value === 'light'" icon="fa-regular fa-sun" />
-      <Icon v-show="colorMode.value === 'dark'" icon="fa-regular fa-moon" />
+      <Icon v-show="colorMode.value === 'light'" name="fa6-regular:sun" />
+      <Icon v-show="colorMode.value === 'dark'" name="fa6-regular:moon" />
     </button>
   </ClientOnly>
 </template>

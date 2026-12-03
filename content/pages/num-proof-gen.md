@@ -6,7 +6,7 @@
       "支持实时搜索、数学符号/Python/TeX 多格式输出、分享链接与高级搜索选项。",
       "内置表达式树自动化简与实数分解规则，适合数学娱乐、表达式构造与 Web 工具探索。",
     ],
-  "date": "2026/11/03",
+  "date": "2026-11-03",
   "tags": [["lang", "web"], ["inspiration", "adaptation"], ["content", "tool"]],
   "links":
     [

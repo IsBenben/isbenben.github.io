@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import type { Collections } from '@nuxt/content';
 import { computed } from 'vue';
-import Icon from './Icon.vue';
 
 const props = defineProps<{ article: Collections['pages'] }>();
 
@@ -63,10 +62,10 @@ const copyLink = () => {
       rel="noopener noreferrer"
       class="tool-button"
     >
-      <Icon icon="fa-solid fa-link" /> 查看Markdown源代码
+      <Icon name="fa6-solid:link" /> 查看Markdown源代码
     </a>
     <button class="tool-button" @click="copyLink">
-      <Icon icon="fa-regular fa-copy" /> 复制文章链接
+      <Icon name="fa6-regular:copy" /> 复制文章链接
     </button>
   </div>
 </template>
