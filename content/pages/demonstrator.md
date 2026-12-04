@@ -3,7 +3,7 @@
   "description":
     [
       "这个小程序复制了以 MIT License 开源的 https://github.com/itorr/homo 代码。",
-      "可论证任何数字为 5277 和 7725。",
+      "可将任何数字分别论证为 5277 和 7725。",
     ],
   "date": "2025-02-03",
   "tags": [["lang", "web"], ["inspiration", "adaptation"], ["content", "tool"]],
@@ -26,7 +26,7 @@
       ["/raw/7725-demonstrator.html", "下载：7725论证器"],
     ],
   "hide": false,
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-04",
 }
 ---
 
@@ -44,7 +44,7 @@
 
 这个小程序复制了以 MIT License 开源的 <https://github.com/itorr/homo> 代码。
 
-将数字输入至输入框即可，可论证任何数字为 `5277` 和 `7725`。
+将数字输入至输入框即可，可将任何数字分别论证为 `5277` 和 `7725`。
 
 ## 示例
 

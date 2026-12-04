@@ -3,7 +3,7 @@
   "description":
     [
       "Python制作的字符画程序，可以把图片用字符显示出来。",
-      "使用方法：安装pillow库，在相同目录放置字体font.ttf",
+      "使用方法：安装Pillow库，在相同目录放置字体font.ttf",
     ],
   "date": "2024-11-09",
   "tags":
@@ -18,7 +18,7 @@
     ],
   "downloads": [["/raw/characters-drawing.py", "下载：字符画程序"]],
   "hide": false,
-  "updatedAt": "2026-06-27",
+  "updatedAt": "2026-12-04",
 }
 ---
 
@@ -37,7 +37,7 @@ Python制作的字符画程序，可以把任意图片用字符画的形式显�
 ### 环境准备
 
 1. 安装 Python 3.x
-2. 安装依赖库 `pillow`：
+2. 安装依赖库 `Pillow`：
    ```bash
    pip install pillow
    ```
@@ -51,7 +51,7 @@ Python制作的字符画程序，可以把任意图片用字符画的形式显�
 python characters-drawing.py
 ```
 
-即打开`tkinter`窗口，选择图片，调整参数，点击转换即可。
+运行后会打开`tkinter`窗口。用户选择图片，调整参数，点击转换即可。
 
 ## 技术原理
 
@@ -65,7 +65,7 @@ python characters-drawing.py
 
 ### 字符映射原理
 
-程序首先读取字体文件，将字符集中的每个字符逐个渲染到一张临时灰度图上，并统计该字符所占像素的平均灰度值，建立灰度与字符的映射表。随后计算目标图片每个像素灰度，再依据映射表二分查找最接近的字符，最终拼接成完整的字符画。
+程序首先读取字体文件，将字符集中的每个字符逐个渲染到一张临时灰度图上，并统计该字符所占像素的平均灰度值，建立灰度与字符的映射表。随后计算目标图片每个像素的灰度，再依据映射表二分查找最接近的字符，最终拼接成完整的字符画。
 
 ## 注意事项
 
@@ -76,4 +76,4 @@ python characters-drawing.py
 
 ![使用字符画工具转换的print函数图像](/raw/characters-drawing-gui.png)
 
-![将任意文件转换为字符画的工具界面](/raw/characters-drawing-output.png)
+![将任意图片转换为字符画的工具界面](/raw/characters-drawing-output.png)

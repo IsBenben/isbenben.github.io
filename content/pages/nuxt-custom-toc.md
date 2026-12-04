@@ -10,7 +10,7 @@
   "links": [],
   "downloads": [],
   "hide": false,
-  "updatedAt": "2026-06-27",
+  "updatedAt": "2026-12-04",
 }
 ---
 
@@ -24,7 +24,7 @@ Nuxt基于Vue，用于构建Web应用，支持文件路由，服务端渲染等�
 
 ## 前置条件
 
-本文基于`node v24`，`npm 11`，`nuxt 4`和`nuxt content 3`。
+本文基于`node v24`、`npm 11`、`nuxt 4`和`nuxt content 3`。
 
 首先需要`rehype-slug`和`rehype-autolink-headings`两个插件，可以通过`npm`安装。
 
@@ -82,6 +82,6 @@ export default defineNuxtConfig({
 
 ## 代码解释
 
-在代码中，首先配置了`rehype-slug`插件生成`id`属性。该插件中使用了`github-slugger`的生成方式，兼容多语言。注意渲染未经授权的Markdown**可能造成跨站脚本攻击**，可参考文档配置单独前缀。
+在代码中，首先配置了`rehype-slug`插件生成`id`属性。该插件中使用了`github-slugger`的生成方式，兼容多语言。仍需注意，渲染未经授权的Markdown**可能造成跨站脚本攻击**，可参考文档配置单独前缀。
 
 之后配置了`rehype-autolink-headings`插件。注意该插件仅对有id属性的元素生效。配置支持多种方式，可参考文档。本示例使用了追加（`append`）模式，添加`span`并带有分节符。在`properties`中可以配置元素的额外属性。
